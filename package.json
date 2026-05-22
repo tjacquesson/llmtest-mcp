@@ -2,6 +2,7 @@
   "name": "llmtest-mcp",
   "version": "0.6.1",
   "description": "LLMTest MCP server — benchmark AI models and get cost-saving suggestions in your IDE",
+  "mcpName": "io.github.tjacquesson/llmtest-mcp",
   "type": "module",
   "bin": {
     "llmtest-mcp": "./bin.js"
